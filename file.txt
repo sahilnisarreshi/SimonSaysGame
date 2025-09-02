@@ -1,0 +1,4 @@
+1. keypress --> Game start
+2. level1 + buttonFlash  (Game will wait untill user enters into the sequence)
+3. press button (now we will check the button press by user matches the game sequence or not if
+sequence is same then LEVEL UP   and we will wait for users another button press    if not Game Over)
