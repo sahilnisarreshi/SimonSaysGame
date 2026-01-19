@@ -22,13 +22,13 @@ function gameFlash(btn){
     btn.classList.add("flash");
     setTimeout(function(){
         btn.classList.remove("flash")
-    },150);
+    },550);
 }
 function userFlash(btn){
     btn.classList.add("userflash");
     setTimeout(function(){
         btn.classList.remove("userflash")
-    },150);
+    },550);
 }
 
 
@@ -74,7 +74,7 @@ function btnPress(){
     // console.log(this)
     userFlash(btn);
 
-    userClr = btn.getAttribute("id");
+    let userClr = btn.getAttribute("id");
     console.log(userClr);
     userSeq.push(userClr);
     checkAns(userSeq.length-1);
